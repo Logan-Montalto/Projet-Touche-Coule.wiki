@@ -1,0 +1,1 @@
+<p align="center">[[img/diagramme_UML_final.jpg]]</p>
