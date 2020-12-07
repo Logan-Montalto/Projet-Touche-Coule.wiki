@@ -1,1 +1,1 @@
-Architecture
+<p align="center">[[img/diagrammeArchitecture_final.jpg]]</p>
