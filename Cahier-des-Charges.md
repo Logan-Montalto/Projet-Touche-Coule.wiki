@@ -1,1 +1,1 @@
-<p align="center">[[pdf/CdC-projet-touche-coule.pdf]]</p>
+[CdC Projet Touché-Coulé](pdf/CdC-projet-touche-coule.pdf "CdC Projet Touch Coule PDF")
