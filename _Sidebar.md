@@ -1,5 +1,6 @@
 # Projet
 * [Home](https://github.com/Logan-Montalto/Projet-Touche-Coule/wiki)
-## Diagrammes
+## Cahier des charges et Diagrammes
+* [Cahier des Charges]
 * [Diagramme UML](https://github.com/Logan-Montalto/Projet-Touche-Coule/wiki/Diagramme-UML)
 * [Diagramme d'Architecture](https://github.com/Logan-Montalto/Projet-Touche-Coule/wiki/Diagramme-d'Architecture)
