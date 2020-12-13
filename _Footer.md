@@ -1,1 +1,1 @@
-Editeurs Liam Beaufils & Logan Montalto
+**_Editeurs Liam Beaufils & Logan Montalto_**
