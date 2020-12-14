@@ -1,7 +1,7 @@
 Pour ce Projet, nous avons fait la plupart du travail ensemble. Cependant, nous nous sommes repartis les demandes fonctionnelles pour les évaluations individuelles.
 * Liam et Logan --> Mode Solo
-* Liam --> 
-* Logan -->
+* Liam --> Mode contre l'ordinateur
+* Logan --> Mode Multijoueur
 
 Pour les Outils, nous avons utilisé nos connaissances Python venant des TP que nous avons fait. De plus, nous avons regardé des vidéos tutoriels sur certains points que nous ne connaissions pas.
 Pour le GitHub, nous avons utilisé GitKraken qui permet d'exporter directement les fichiers locaux de notre ordinateur sur notre repositorie GitHub lorsque l'on fait des modifications dans nos fichiers PyCharm.
