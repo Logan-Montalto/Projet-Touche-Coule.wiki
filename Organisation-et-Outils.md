@@ -9,4 +9,4 @@ Pour les Outils, nous avons utilisé nos connaissances Python venant des TP que 
 Pour le GitHub, nous avons utilisé GitKraken qui permet d'exporter directement les fichiers locaux de notre ordinateur sur notre repositorie GitHub lorsque l'on fait des modifications dans nos fichiers PyCharm.
 
 ## Analyse de Fonctionnement
-Nou
+Notre fonctionnement n'était pas assez productif car nous nous sommes pas très bien réparti le travail et nous avons trainé sur certains points du projet qui n'étaient pas les plus importants.
