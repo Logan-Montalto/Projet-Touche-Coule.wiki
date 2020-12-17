@@ -10,3 +10,4 @@ Pour le GitHub, nous avons utilisé GitKraken qui permet d'exporter directement 
 
 ## Analyse de Fonctionnement
 Notre fonctionnement n'était pas assez productif car nous ne nous sommes pas très bien répartis le travail et nous avons trainé sur certains points du projet qui n'étaient pas les plus importants.
+Pour améliorer cela, nous aurions du nous fixer des heures de travail qui nous aurait rendu plus productif.
